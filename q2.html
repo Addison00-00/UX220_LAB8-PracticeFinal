@@ -32,16 +32,16 @@
     </main>
 
     <footer>
-        <script>
-            class CopyrightYear extends HTMLElement {
-                connectedCallback() {
-                    const currentYear = new Date().getFullYear();
-                    this.innerHTML = `&copy; ADDISON ${2026}. All rights reserved.`;
-                }
+         <script>
+        class CopyrightYear extends HTMLElement {
+            connectedCallback() {
+                const currentYear = new Date().getFullYear();
+                this.innerHTML = `&copy; ADDISON ${currentYear}. All rights reserved.`;
             }
+        }
 
-            customElements.define('copyright-year', CopyrightYear);
-        </script>
+        customElements.define('copyright-year', CopyrightYear);
+    </script>
     </footer>
 </body>
 

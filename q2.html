@@ -5,16 +5,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tim Berners-Lee - Inventor of the World Wide Web</title>
+    <title><em>Tim Berners-Lee</em> - <strong>Inventor</strong> of the World Wide Web</title>
 </head>
+
 
 <body>
     <main>
-        <h1>Tim Berners-Lee: Inventor of the World Wide Web</h1>
+        <h1><strong>Tim Berners-Lee</strong>: <em>Inventor of the World Wide Web</em></h1>
         <a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">
             <img src="TimBernersLee.jpg" alt="Portrait Of Tim Berners-Lee"
-                title="Click To Learn More About Tim Berners-Lee On Wikipedia"
-                style="width: 300px; height: auto; display: block; margin: 0 auto;">
+                title="Click To Learn More About Tim Berners-Lee On Wikipedia" height="auto" width="300"
+                style="display: block; margin-right: auto;">
         </a>
         <h4>Sir Timothy John Berners-Lee, also known as TimBL, is a British computer scientist best known as the
             inventor of the World Wide Web.</h4>
@@ -30,18 +31,19 @@
             growth of the internet.</p>
         <p>[Note: Edit & Review Top Sections And This Placeholder For "Definitions"]</p>
     </main>
+    
 
     <footer>
-         <script>
-        class CopyrightYear extends HTMLElement {
-            connectedCallback() {
-                const currentYear = new Date().getFullYear();
-                this.innerHTML = `&copy; ADDISON ${currentYear}. All rights reserved.`;
+        <script>
+            class CopyrightYear extends HTMLElement {
+                connectedCallback() {
+                    const currentYear = new Date().getFullYear();
+                    this.innerHTML = `&copy; ADDISON ${currentYear}. All rights reserved.`;
+                }
             }
-        }
 
-        customElements.define('copyright-year', CopyrightYear);
-    </script>
+            customElements.define('copyright-year', CopyrightYear);
+        </script>
     </footer>
 </body>
 
